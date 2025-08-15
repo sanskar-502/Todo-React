@@ -1,7 +1,3 @@
-Alright — I’ll give you a **complete README.md** for your Todo app based on the code you shared, with explanations, setup instructions, features, and even code snippets so someone else can run it easily.
-
----
-
 # 📝 React Todo App with Context API & LocalStorage
 
 A simple yet functional **Todo List Application** built using **React**, **Context API**, and **LocalStorage** for persistent data storage.  
@@ -57,7 +53,7 @@ src/
 
 ```bash
 git clone https://github.com/sanskar-502/Todo-React.git
-cd react-todo-app
+cd Todo-React
 ````
 
 2️⃣ **Install Dependencies**
@@ -128,11 +124,6 @@ useEffect(() => {
 }, [todos]);
 ```
 
----
-
-## 🎨 UI Preview
-
-![Todo App Screenshot](https://via.placeholder.com/800x400?text=Todo+App+Screenshot)
 
 ---
 
@@ -163,4 +154,3 @@ GitHub: [@sanskar-502](https://github.com/sanskar-502/)
 
 This project is licensed under the **MIT License** — free to use and modify.
 
-```
